@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:fx_2_folder/progress-bar/design/grid.dart';
 import 'package:fx_2_folder/progress-bar/progress_bar.dart';
+import 'package:fx_2_folder/progress-bar/strategies/circlula_progress_strategy.dart';
+import 'package:fx_2_folder/progress-bar/strategies/linear_progress_strategy.dart';
 import 'package:fx_2_folder/progress-bar/strategies/wave_progress_strategy.dart';
 
 class ProgressBarDemo extends StatefulWidget {
